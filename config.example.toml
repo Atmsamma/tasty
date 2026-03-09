@@ -1,0 +1,23 @@
+[cortex]
+host = "localhost"
+port = 9090
+agent_name = "tasty"
+
+[llm]
+provider = "openai"          # openai | anthropic | local
+model = "gpt-4o"
+api_key_env = "OPENAI_API_KEY"
+
+[loop]
+max_iterations = 50
+min_new_nodes_per_iteration = 1
+stop_on_no_discoveries = true
+briefing_token_budget = 2000
+
+[graph]
+default_importance = 0.5
+discovery_importance = 0.7
+decision_importance = 0.8
+question_importance = 0.6
+decay_enabled = true
+auto_link_threshold = 0.75
